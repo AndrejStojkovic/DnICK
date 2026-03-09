@@ -1,1 +1,1 @@
-Repository for all Human Interface Design (Дницк) exercises at FCSE.
+Repository for all Human-computer interaction design (Дницк) exercises at FCSE.
