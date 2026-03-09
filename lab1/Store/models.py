@@ -9,7 +9,7 @@ class Category(models.Model):
 
 class Company(models.Model):
     name = models.CharField(max_length=64)
-    date_founded = models.DateField(auto_now_add=True)
+    date_founded = models.DateField()
 
     class CategoryType(models.IntegerChoices):
         SMALL = 1, 'Small'

@@ -28,7 +28,7 @@ class Migration(migrations.Migration):
             fields=[
                 ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
                 ('name', models.CharField(max_length=64)),
-                ('date_founded', models.DateField(auto_now_add=True)),
+                ('date_founded', models.DateField()),
                 ('type', models.IntegerField(choices=[(1, 'Small'), (2, 'Medium'), (3, 'Big')], default=1)),
             ],
         ),
